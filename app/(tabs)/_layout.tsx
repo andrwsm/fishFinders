@@ -2,12 +2,18 @@ import { Tabs } from 'expo-router';
 import React from 'react';
 import { Platform } from 'react-native';
 
-import { HapticTab } from '@/components/HapticTab';
-import { IconSymbol } from '@/components/ui/IconSymbol';
-import TabBarBackground from '@/components/ui/TabBarBackground';
+import { HapticTab } from '@/frontend/components/HapticTab';
+import { IconSymbol } from '@/frontend/components/ui/IconSymbol';
+import TabBarBackground from '@/frontend/components/ui/TabBarBackground';
 import { Colors } from '@/constants/Colors';
 import { useColorScheme } from '@/hooks/useColorScheme';
 
+/**
+ * Tab Layout Component
+ * 
+ * Configures the main tab navigation for the Fish Finders app.
+ * Updated to use the new frontend component structure and Fish Finders branding.
+ */
 export default function TabLayout() {
   const colorScheme = useColorScheme();
 
@@ -37,7 +43,7 @@ export default function TabLayout() {
         name="explore"
         options={{
           title: 'Explore',
-          tabBarIcon: ({ color }) => <IconSymbol size={28} name="paperplane.fill" color={color} />,
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name="map.fill" color={color} />,
         }}
       />
     </Tabs>
